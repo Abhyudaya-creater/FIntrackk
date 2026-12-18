@@ -1,0 +1,6 @@
+{
+  "identifier": "main",
+  "description": "Fintrack main window",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

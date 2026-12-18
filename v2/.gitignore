@@ -1,0 +1,17 @@
+node_modules/
+.npm-cache/
+.pip-cache/
+.analysis/
+dist/
+src-tauri/target/
+src-tauri/binaries/
+backend/.venv/
+backend/.venv311/
+.ocr-bench/
+backend/build/
+backend/dist/
+backend/__pycache__/
+backend/*.spec
+*.db
+*.db-*
+workspace-data/
